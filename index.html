@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:400,500,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="login-details">
+        <nav>
+          <div class="login-box">
+            <h2 class="welcome">Log IN</h2>
+
+            <form action="">
+              <div class="input-box">
+                <input
+                  type="text"
+                  placeholder=" "
+                  class="login__input login__input--user"
+                  required
+                />
+                <label for="">Name</label>
+              </div>
+
+              <div class="input-box">
+                <input
+                  type="password"
+                  placeholder=" "
+                  class="login__input login__input--pin"
+                  required
+                />
+                <label for="">password</label>
+              </div>
+              <div class="forgot-info">
+                <button class="btn-overlay">forgot information</button>
+              </div>
+
+              <div class="">
+                <button type="submit" class="login__btn">Log in</button>
+              </div>
+            </form>
+          </div>
+        </nav>
+        <span style="--i: 0"></span>
+        <span style="--i: 1"></span>
+        <span style="--i: 2"></span>
+        <span style="--i: 3"></span>
+        <span style="--i: 4"></span>
+        <span style="--i: 5"></span>
+        <span style="--i: 6"></span>
+        <span style="--i: 7"></span>
+        <span style="--i: 8"></span>
+        <span style="--i: 9"></span>
+        <span style="--i: 10"></span>
+        <span style="--i: 11"></span>
+        <span style="--i: 12"></span>
+        <span style="--i: 13"></span>
+        <span style="--i: 14"></span>
+        <span style="--i: 15"></span>
+        <span style="--i: 16"></span>
+        <span style="--i: 17"></span>
+        <span style="--i: 18"></span>
+        <span style="--i: 19"></span>
+        <span style="--i: 20"></span>
+        <span style="--i: 21"></span>
+        <span style="--i: 22"></span>
+        <span style="--i: 23"></span>
+        <span style="--i: 24"></span>
+        <span style="--i: 25"></span>
+        <span style="--i: 26"></span>
+        <span style="--i: 27"></span>
+        <span style="--i: 28"></span>
+        <span style="--i: 29"></span>
+        <span style="--i: 30"></span>
+        <span style="--i: 31"></span>
+        <span style="--i: 32"></span>
+        <span style="--i: 33"></span>
+        <span style="--i: 34"></span>
+        <span style="--i: 35"></span>
+        <span style="--i: 36"></span>
+        <span style="--i: 37"></span>
+        <span style="--i: 38"></span>
+        <span style="--i: 39"></span>
+        <span style="--i: 40"></span>
+        <span style="--i: 41"></span>
+        <span style="--i: 42"></span>
+        <span style="--i: 43"></span>
+        <span style="--i: 44"></span>
+        <span style="--i: 45"></span>
+        <span style="--i: 46"></span>
+        <span style="--i: 47"></span>
+        <span style="--i: 48"></span>
+      </div>
+    </div>
+
+    <main class="app">
+      <div class="balance">
+        <div>
+          <p class="balance__label">Current balance</p>
+          <p class="balance__date">
+            As of <span class="date">05/03/2037</span>
+          </p>
+        </div>
+        <p class="balance__value">0000€</p>
+      </div>
+      <!--MOVEMENTS -->
+      <div class="movements">
+        <div class="movements__row">
+          <div class="movements__type movements__type--deposit">2 deposit</div>
+          <div class="movements__date">3 days ago</div>
+          <div class="movements__value">4 000€</div>
+        </div>
+        <div class="movements__row">
+          <div class="movements__type movements__type--withdrawal">
+            1 withdrawal
+          </div>
+          <div class="movements__date">24/01/2037</div>
+          <div class="movements__value">-378€</div>
+        </div>
+      </div>
+      <!-- summary -->
+      <div class="summary">
+        <p class="summary__label">In</p>
+        <p class="summary__value summary__value--in">0000€</p>
+        <p class="summary__label">Out</p>
+        <p class="summary__value summary__value--out">0000€</p>
+        <p class="summary__label">Interest</p>
+        <p class="summary__value summary__value--interest">0000€</p>
+        <button class="btn--sort">&downarrow; SORT</button>
+      </div>
+      <!-- OPERATION: TRANSFERS -->
+      <div class="operation operation--transfer">
+        <h2>Transfer money</h2>
+        <form class="form form--transfer">
+          <input type="text" class="form__input form__input--to" />
+          <input type="number" class="form__input form__input--amount" />
+          <button class="form__btn form__btn--transfer">&rarr;</button>
+          <label class="form__label">Transfer to</label>
+          <label class="form__label">Amount</label>
+        </form>
+      </div>
+      <!-- OPERATION: LOAN -->
+      <div class="operation operation--loan">
+        <h2>Request loan</h2>
+        <form class="form form--loan">
+          <input type="number" class="form__input form__input--loan-amount" />
+          <button class="form__btn form__btn--loan">&rarr;</button>
+          <label class="form__label form__label--loan">Amount</label>
+        </form>
+      </div>
+      <!-- OPERATION: CLOSE -->
+      <div class="operation operation--close">
+        <h2>Close account</h2>
+        <form class="form form--close">
+          <input type="text" class="form__input form__input--user" />
+          <input
+            type="password"
+            maxlength="6"
+            class="form__input form__input--pin"
+          />
+          <button class="form__btn form__btn--close">&rarr;</button>
+          <label class="form__label">Confirm user</label>
+          <label class="form__label">Confirm PIN</label>
+        </form>
+      </div>
+      <!-- LOGOUT TIMER -->
+      <p class="logout-timer">
+        You will be logged out in <span class="timer">05:00</span>
+      </p>
+    </main>
+
+    <div class="overlay">
+      <div class="message">
+        <div class="bank-img">
+          <img src="./assets/images (1).jpg" alt="" />
+        </div>
+
+        <div class="message-content">
+          <h3>
+            please choose one of these usernames with it's pin to see the
+            content
+          </h3>
+
+          <div class="login-info">
+            <div class="username">
+              <b>username*</b>
+              <p>js</p>
+              <p>jd</p>
+            </div>
+
+            <div class="pin">
+              <b>Pin*</b>
+              <p>1111</p>
+              <p>2222</p>
+            </div>
+          </div>
+
+          <button class="gotItBtn">Got it</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./assets/script.js"></script>
+  </body>
+</html>
